@@ -33,10 +33,8 @@ Then open <http://127.0.0.1:30148>. You need Node.js 22.13 or later and a model 
 
 ## Repositories
 
-| | |
-|---|---|
-| [**hob-bot**](https://github.com/hob-bot/hob-bot) | Hob itself: server, web interface, cloud desktop and command line |
-| [**hob-plugins**](https://github.com/hob-bot/hob-plugins) | The official plugins and apps, and how to write your own |
+- [**hob-bot**](https://github.com/hob-bot/hob-bot): Hob itself, with the server, web interface, cloud desktop and command line
+- [**hob-plugins**](https://github.com/hob-bot/hob-plugins): the official plugins and apps, and how to write your own
 
 The source is public under the [Hob Community License](https://github.com/hob-bot/hob-bot/blob/main/LICENSE): free for yourself, your household and your own organization. Questions and ideas are welcome in [Issues](https://github.com/hob-bot/hob-bot/issues).
 
